@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Social Brain · Chiefs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/style.css" />
+
+  <!-- React 18 + ReactDOM + Babel-standalone via CDN (no build step) -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
+</head>
+<body>
+  <div id="root">
+    <div style="height:100%;display:flex;align-items:center;justify-content:center;color:#9aa;font-family:'JetBrains Mono',monospace;font-size:13px">
+      Loading Social Brain…
+    </div>
+  </div>
+
+  <!-- The whole app. Babel transpiles JSX in the browser so the proto's components port directly. -->
+  <script type="text/babel" data-presets="react" src="/app.jsx"></script>
+</body>
+</html>

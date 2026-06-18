@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "dave-node", "runtimeExecutable": ".venv/bin/uvicorn", "runtimeArgs": ["node:app","--host","127.0.0.1","--port","8161"], "port": 8161}
+  ]
+}

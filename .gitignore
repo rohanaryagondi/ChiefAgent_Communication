@@ -1,0 +1,30 @@
+# Secrets — never commit
+.env
+
+# Live demo state (regenerated from seed.json via /demo/reset)
+backend/data/state.json
+# Per-node A2A stores — each Chief's OWN private store. Never commit (esp. to the public repo);
+# these contain principals' private facts. Synthetic fixtures (data/synthetic_principals/) stay tracked.
+backend/data/*/state.json
+backend/data/*/seed.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Weave / W&B local artifacts
+wandb/
+.weave/
+
+# Frontend (Session 5)
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

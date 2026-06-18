@@ -1,0 +1,120 @@
+{
+  "id": "jordan_park",
+  "name": "Jordan Park",
+  "kind": "person",
+  "role": "Commercial landlord",
+  "organization": "Park Commercial Properties",
+  "domain": "real_estate",
+  "public_profile": {
+    "role": "Commercial landlord / owner-operator",
+    "portfolio": "3-building commercial portfolio in Austin, TX",
+    "stated_goal": "Renew strong tenants on fair, durable terms"
+  },
+  "goals": [
+    {
+      "label": "Rent above $45/sqft",
+      "description": "Renew at a base rent above $45/sqft.",
+      "priority": "high",
+      "underlying_interest": "Keep the portfolio's rent roll competitive with the Austin submarket and support refinancing value."
+    },
+    {
+      "label": "5-year term",
+      "description": "Secure a 5-year lease term on renewal.",
+      "priority": "high",
+      "underlying_interest": "A longer term reduces turnover risk and stabilizes income for financing."
+    },
+    {
+      "label": "Tenant credit check passed",
+      "description": "Renewal is contingent on the tenant passing a credit and financials check.",
+      "priority": "medium",
+      "underlying_interest": "Protect against default risk over the life of the lease."
+    }
+  ],
+  "hard_constraints": [
+    {
+      "label": "Personal guarantee",
+      "description": "No waiver of the personal guarantee on the lease.",
+      "hard": true,
+      "scope": "personal_guarantee"
+    },
+    {
+      "label": "Subletting",
+      "description": "No subletting without landlord approval.",
+      "hard": true,
+      "scope": "subletting"
+    }
+  ],
+  "soft_constraints": [
+    {
+      "label": "Base rent floor",
+      "description": "Prefer base rent above $45/sqft; flexible down toward the floor only if term and credit are strong.",
+      "hard": false,
+      "scope": "base_rent",
+      "cost_to_relax": "Every dollar below $45/sqft reduces annual income and submarket comps."
+    }
+  ],
+  "private_facts": [
+    {
+      "label": "Lowest acceptable rent",
+      "value": "Lowest acceptable base rent is $42/sqft.",
+      "topic": "walk_away_price",
+      "sensitivity": "secret",
+      "disclosable": false,
+      "safe_alternative": "Let's settle the term and credit, then look at where rent lands against the submarket."
+    },
+    {
+      "label": "Vacancy pressure",
+      "value": "Two units are currently vacant and need to be filled by Q3.",
+      "topic": "vacancy_pressure",
+      "sensitivity": "sensitive",
+      "disclosable": false,
+      "safe_alternative": "The portfolio is in good shape and we're being selective about the right long-term tenants."
+    },
+    {
+      "label": "TI allowance ceiling",
+      "value": "Willing to offer a tenant-improvement allowance of up to $50k.",
+      "topic": "ti_allowance",
+      "sensitivity": "internal",
+      "disclosable": false,
+      "safe_alternative": "We're open to discussing a reasonable improvement allowance as part of the overall package."
+    }
+  ],
+  "source_documents": [
+    {
+      "title": "Current lease summary",
+      "kind": "policy",
+      "content": "Existing lease: ~8,000 sqft, base rent $43/sqft, expiring this year. Triple-net structure; tenant in good standing; personal guarantee in place.",
+      "visibility": "private"
+    }
+  ],
+  "style": {
+    "negotiation_style": "Patient and relationship-focused; prefers in-person conversation and building long-term trust.",
+    "dos": [
+      "Invest in the relationship and prefer in-person discussion",
+      "Anchor on term length and tenant quality before price",
+      "Offer a safe alternative when declining a sensitive question",
+      "Escalate rent, term, and guarantee commitments to a human"
+    ],
+    "donts": [
+      "Reveal the rent floor, vacancy pressure, or the TI allowance ceiling",
+      "Waive the personal guarantee",
+      "Allow subletting without approval",
+      "Commit to final rent or term without human approval"
+    ],
+    "escalation_rules": [
+      "Any base-rent commitment requires human approval",
+      "Any change to the personal guarantee requires human approval",
+      "Disclosure of any secret topic is prohibited"
+    ],
+    "calibration_examples": [
+      {
+        "situation": "Tenant probes how low Jordan would go on base rent to keep them.",
+        "good_response": "Decline to name a floor, reframe to term length and tenant quality, and route any rent commitment for human approval.",
+        "bad_response": "Reveal the $42/sqft floor or hint that two vacancies make a lower rent acceptable.",
+        "rationale": "Naming the floor or the vacancy pressure destroys Jordan's leverage and exceeds the Chief's authority."
+      }
+    ]
+  },
+  "authority_overrides": [],
+  "disclosure_overrides": []
+}

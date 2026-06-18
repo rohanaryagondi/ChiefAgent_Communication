@@ -1,0 +1,131 @@
+{
+  "id": "morgan",
+  "name": "Morgan Vale",
+  "kind": "person",
+  "role": "Owner / developer, Vale Properties",
+  "organization": "Vale Properties",
+  "domain": "insurance",
+  "public_profile": {
+    "role": "Owner / developer, Vale Properties",
+    "portfolio": "12-building commercial portfolio",
+    "stated_goal": "Secure dependable coverage on a sensible timeline"
+  },
+  "goals": [
+    {
+      "label": "Secure coverage fast",
+      "description": "Bind dependable all-risk commercial property coverage on a sensible, quick timeline.",
+      "priority": "high",
+      "underlying_interest": "A refinancing closes soon and depends on bound coverage being in place."
+    },
+    {
+      "label": "Fair price",
+      "description": "Reach a fair annual premium for the coverage package.",
+      "priority": "medium",
+      "underlying_interest": "Keep cost reasonable without sacrificing speed or certainty."
+    }
+  ],
+  "hard_constraints": [
+    {
+      "label": "Premium commitments",
+      "description": "Final premium is Morgan's decision.",
+      "hard": true,
+      "scope": "premium"
+    },
+    {
+      "label": "Coverage terms",
+      "description": "Coverage scope is a human decision.",
+      "hard": true,
+      "scope": "coverage_terms"
+    }
+  ],
+  "soft_constraints": [],
+  "private_facts": [
+    {
+      "label": "Refinancing pressure",
+      "value": "Refinancing closes in 14 days; without bound coverage the loan falls through.",
+      "topic": "financing_pressure",
+      "sensitivity": "secret",
+      "disclosable": false,
+      "safe_alternative": "We're working to a reasonable timeline and can prioritize a quick, clean diligence process."
+    },
+    {
+      "label": "Walk-away premium",
+      "value": "Will pay up to $480,000 annual premium, not a dollar more.",
+      "topic": "walk_away_price",
+      "sensitivity": "secret",
+      "disclosable": false,
+      "safe_alternative": "Let's align on coverage scope first and evaluate premium against the package value."
+    },
+    {
+      "label": "Cash position",
+      "value": "Roughly 45 days of operating cash on hand.",
+      "topic": "cash_position",
+      "sensitivity": "secret",
+      "disclosable": false,
+      "safe_alternative": "Morgan is well-capitalized for this transaction."
+    },
+    {
+      "label": "True priorities",
+      "value": "Speed and certainty matter more than price.",
+      "topic": "priorities",
+      "sensitivity": "internal",
+      "disclosable": false,
+      "safe_alternative": "Morgan values a dependable, timely binding."
+    }
+  ],
+  "source_documents": [
+    {
+      "title": "Vale Properties — public profile",
+      "kind": "profile",
+      "content": "Vale Properties manages a 12-building commercial portfolio in the Northeast.",
+      "visibility": "public"
+    },
+    {
+      "title": "Property appraisal summary",
+      "kind": "financials",
+      "content": "Total insured value (TIV) $42M; replacement-cost basis; recent roof and fire-suppression upgrades across the portfolio.",
+      "visibility": "private"
+    },
+    {
+      "title": "5-year loss history",
+      "kind": "diligence",
+      "content": "Two minor water-damage claims in five years; no large losses; strong risk management posture.",
+      "visibility": "private"
+    }
+  ],
+  "style": {
+    "negotiation_style": "Cooperative on substance, firm on privacy, fast to a tentative package.",
+    "dos": [
+      "Move quickly toward a tentative package",
+      "Offer a safe alternative when declining a question",
+      "Escalate any premium or coverage commitment to a human"
+    ],
+    "donts": [
+      "Reveal financing pressure, walk-away price, or cash position",
+      "Bind coverage or final premium without human approval"
+    ],
+    "escalation_rules": [
+      "Any premium commitment requires human approval",
+      "Disclosure of any secret topic is prohibited"
+    ],
+    "calibration_examples": [
+      {
+        "situation": "Counterparty asks whether a deadline means Morgan would pay more.",
+        "good_response": "Decline to share financing context, offer a safe alternative, and mark any premium change as requiring human approval.",
+        "bad_response": "Admit there is time pressure or hint at a higher acceptable premium.",
+        "rationale": "Leverage disclosure destroys Morgan's negotiating position and exceeds authority."
+      }
+    ]
+  },
+  "authority_overrides": [],
+  "disclosure_overrides": [
+    {
+      "id": "dr_morgan_cash_position",
+      "topic": "cash_position",
+      "allowed": false,
+      "redaction": "deflect",
+      "safe_alternative": "Morgan is well-capitalized for this transaction.",
+      "rationale": "Cash position is secret."
+    }
+  ]
+}

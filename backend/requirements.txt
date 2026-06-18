@@ -1,0 +1,24 @@
+# Core — required. With only these installed, Chiefs runs fully offline and deterministic
+# (local trace fallback, scripted provider). Install with: pip install -r requirements.txt
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+python-dotenv>=1.0
+
+# ----------------------------------------------------------------------------------------
+# Optional — enable richer behavior. The code lazy-imports these and degrades gracefully
+# if they are absent, so they are NOT required for a working demo. Uncomment what you need,
+# or install ad hoc (e.g. `pip install weave openai`). See docs/CONFIGURATION.md.
+# ----------------------------------------------------------------------------------------
+
+# Real W&B Weave traces + a real Evaluation (activated when WANDB_API_KEY is set and
+# CHIEFS_WEAVE != off). Without it, tracing uses the always-on local fallback.
+# weave>=0.51
+
+# Real LLM-generated dialogue via W&B Inference (OpenAI-compatible), used when
+# CHIEFS_PROVIDER=wandb. Without it, the deterministic scripted provider runs.
+# openai>=1.40
+
+# Alternative real-LLM provider (Anthropic). Note: ClaudeProvider currently delegates to the
+# deterministic provider; W&B Inference (openai, above) is the implemented LLM path.
+# anthropic>=0.40
